@@ -2,69 +2,50 @@
   <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
-<!-- Row 1: Editorial Hero Bento -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img src="./assets/banner-dark.svg" alt="GXSZone — Building zero-dependency systems, native apps & edge platforms" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cover-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cover-light.png" />
+    <img src="./assets/cover-dark.png" alt="GXSZone — Quiet desk by the window" width="100%" />
   </picture>
 </div>
 
-<!-- Row 2 & 3: 2x2 Flagship Bento Grid -->
-<div align="center">
-  <a href="https://github.com/GXSZone/Rux">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GXSZone/GXSZone/output/card-rux-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GXSZone/GXSZone/output/card-rux-light.svg" />
-      <img src="https://raw.githubusercontent.com/GXSZone/GXSZone/output/card-rux-dark.svg" alt="Rux — Zero-dependency native Rust compiler" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/GXSZone/ClipboardX">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GXSZone/GXSZone/output/card-clipboardx-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GXSZone/GXSZone/output/card-clipboardx-light.svg" />
-      <img src="https://raw.githubusercontent.com/GXSZone/GXSZone/output/card-clipboardx-dark.svg" alt="ClipboardX — Offline encrypted Rust + GPUI clipboard manager & account vault" width="49%" />
-    </picture>
-  </a>
-</div>
+<br />
 
-<div align="center">
-  <a href="https://github.com/GXSZone/AGY-Proxy">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GXSZone/GXSZone/output/card-agy-proxy-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GXSZone/GXSZone/output/card-agy-proxy-light.svg" />
-      <img src="https://raw.githubusercontent.com/GXSZone/GXSZone/output/card-agy-proxy-dark.svg" alt="AGY-Proxy — Pure Go non-TUN proxy & multi-account isolation" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/GXSZone/AcctHub">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GXSZone/GXSZone/output/card-accthub-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GXSZone/GXSZone/output/card-accthub-light.svg" />
-      <img src="https://raw.githubusercontent.com/GXSZone/GXSZone/output/card-accthub-dark.svg" alt="AcctHub — Edge-native digital goods platform on Cloudflare Workers + D1" width="49%" />
-    </picture>
-  </a>
-</div>
+### Hi, I'm GXSZone
 
-<!-- Row 4: Core Stack Bento -->
-<div align="center">
+Independent developer on GitHub since 2015. I enjoy crafting fast, self-contained software from first principles — spanning zero-dependency compilers, offline-first native desktop apps, and edge full-stack systems.
+
+---
+
+### Selected Works
+
+- **[Rux](https://github.com/GXSZone/Rux)** &nbsp;`Rust` `Compiler` `JIT`  
+  Zero-dependency native Rust compiler built on MIT Axiomatic Design — compiles directly to standalone zero-CRT PE32+ / ELF64 / Mach-O 64 binaries and W^X in-memory JIT without LLVM.
+
+- **[ClipboardX](https://github.com/GXSZone/ClipboardX)** &nbsp;`Rust` `GPUI` `SQLCipher` · [Download](https://github.com/GXSZone/ClipboardX/releases/latest)  
+  100% offline, encrypted cross-platform clipboard manager & account vault featuring a floating mini-capsule, smart hover preview, native OCR, and zero telemetry.
+
+- **[AGY-Proxy](https://github.com/GXSZone/AGY-Proxy)** &nbsp;`Go` `CGO_ENABLED=0` `GPU UI`  
+  Pure Go non-TUN process-scoped proxy gateway, multi-account sandbox isolation, native GPU desktop UI (D3D11 / Metal / OpenGL), and non-destructive localization tool for Antigravity.
+
+- **[AcctHub](https://github.com/GXSZone/AcctHub)** &nbsp;`TypeScript` `Workers` `D1` `Hono` `React` · [Live Demo](https://accthub-demo.gxszone.workers.dev)  
+  Edge-native multi-tier digital goods & automated fulfillment platform with financial-grade ledger reconciliation, white-label distribution, and payment aggregation.
+
+---
+
+### Toolbox
+
+<p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img src="./assets/stack-dark.svg" alt="GXSZone Core Stack" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,go,ts,react,tailwind,cloudflare,sqlite,kotlin,python,githubactions&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,go,ts,react,tailwind,cloudflare,sqlite,kotlin,python,githubactions&theme=light" />
+    <img src="https://skillicons.dev/icons?i=rust,go,ts,react,tailwind,cloudflare,sqlite,kotlin,python,githubactions&theme=dark" height="36" alt="Rust, Go, TypeScript, React, Tailwind CSS, Cloudflare, SQLite, Kotlin, Python, GitHub Actions" />
   </picture>
-</div>
+</p>
 
-<!-- Row 5: Live Telemetry Double Bento -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GXSZone/GXSZone/output/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GXSZone/GXSZone/output/stats-light.svg" />
-    <img src="https://raw.githubusercontent.com/GXSZone/GXSZone/output/stats-dark.svg" alt="GXSZone Engineering Telemetry" width="100%" />
-  </picture>
-</div>
+---
 
-<!-- Row 6: Contribution Snake -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GXSZone/GXSZone/output/github-contribution-grid-snake-dark.svg" />
@@ -74,5 +55,5 @@
 </div>
 
 <p align="center">
-  <sub>Open to technical discussions, bug reports &amp; pull requests via GitHub Issues on any repository above.</sub>
+  <sub>Feedback, issues, and pull requests are always welcome on any repository above.</sub>
 </p>

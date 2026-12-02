@@ -1,4 +1,4 @@
-name: Update Profile Telemetry
+name: Update Contribution Snake
 
 on:
   schedule:
@@ -8,35 +8,19 @@ on:
     branches:
       - main
     paths:
-      - "scripts/**"
       - ".github/workflows/update-profile.yml"
 
 permissions:
   contents: write
 
 concurrency:
-  group: update-profile-telemetry
+  group: update-contribution-snake
   cancel-in-progress: true
 
 jobs:
-  build-assets:
+  generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-
-      - name: Generate self-hosted engineering stats SVGs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_USERNAME: ${{ github.repository_owner }}
-          OUT_DIR: dist
-        run: node scripts/generate-stats.mjs
-
       - name: Generate light & dark contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
@@ -47,7 +31,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Publish generated SVGs to orphan output branch
+      - name: Publish SVGs to orphan output branch
         run: |
           set -euo pipefail
           cd dist
@@ -55,7 +39,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
-          git commit -m "chore: refresh profile telemetry SVGs"
+          git commit -m "chore: refresh contribution snake SVGs"
           git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git push --force origin output
         env:
