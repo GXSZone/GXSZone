@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="92" viewBox="0 0 900 92" fill="none" role="img" aria-label="GXSZone 核心技术栈">
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <!-- Col 1 -->
+    <g transform="translate(0, 0)">
+      <rect x="0.5" y="0.5" width="291" height="91" rx="14" fill="#0D1117" stroke="#262E3D"/>
+      <circle cx="22" cy="24" r="3.5" fill="#F59E0B"/>
+      <text x="33" y="28" fill="#8B949E" font-size="11.5" font-weight="700" letter-spacing="0.4">系统与原生桌面</text>
+      <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">
+        <rect x="18" y="42" width="44" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="40" y="58" text-anchor="middle" fill="#F0F6FC">Rust</text>
+        <rect x="68" y="42" width="32" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="84" y="58" text-anchor="middle" fill="#F0F6FC">Go</text>
+        <rect x="106" y="42" width="44" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="128" y="58" text-anchor="middle" fill="#E6EDF3">GPUI</text>
+        <rect x="156" y="42" width="76" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="194" y="58" text-anchor="middle" fill="#E6EDF3">SQLCipher</text>
+        <rect x="238" y="42" width="38" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="257" y="58" text-anchor="middle" fill="#C9D1D9">JIT</text>
+      </g>
+    </g>
+
+    <!-- Col 2 -->
+    <g transform="translate(304, 0)">
+      <rect x="0.5" y="0.5" width="291" height="91" rx="14" fill="#0D1117" stroke="#262E3D"/>
+      <circle cx="22" cy="24" r="3.5" fill="#3B82F6"/>
+      <text x="33" y="28" fill="#8B949E" font-size="11.5" font-weight="700" letter-spacing="0.4">边缘与全栈开发</text>
+      <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">
+        <rect x="18" y="42" width="78" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="57" y="58" text-anchor="middle" fill="#F0F6FC">TypeScript</text>
+        <rect x="102" y="42" width="62" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="133" y="58" text-anchor="middle" fill="#E6EDF3">Workers</text>
+        <rect x="170" y="42" width="44" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="192" y="58" text-anchor="middle" fill="#E6EDF3">Hono</text>
+        <rect x="220" y="42" width="54" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="247" y="58" text-anchor="middle" fill="#E6EDF3">React</text>
+      </g>
+    </g>
+
+    <!-- Col 3 -->
+    <g transform="translate(608, 0)">
+      <rect x="0.5" y="0.5" width="291" height="91" rx="14" fill="#0D1117" stroke="#262E3D"/>
+      <circle cx="22" cy="24" r="3.5" fill="#38BDF8"/>
+      <text x="33" y="28" fill="#8B949E" font-size="11.5" font-weight="700" letter-spacing="0.4">数据存储与工具链</text>
+      <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">
+        <rect x="18" y="42" width="62" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="49" y="58" text-anchor="middle" fill="#E6EDF3">D1/SQL</text>
+        <rect x="86" y="42" width="60" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="116" y="58" text-anchor="middle" fill="#E6EDF3">Drizzle</text>
+        <rect x="152" y="42" width="56" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="180" y="58" text-anchor="middle" fill="#E6EDF3">Kotlin</text>
+        <rect x="214" y="42" width="60" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+        <text x="244" y="58" text-anchor="middle" fill="#E6EDF3">Python</text>
+      </g>
+    </g>
+  </g>
+</svg>
