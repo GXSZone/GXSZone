@@ -14,7 +14,7 @@
 
 <br />
 
-Independent open-source builder shipping across **systems compilers**, **offline-first native desktop apps**, **edge full-stack platforms**, and **LLM-driven automation**.  
+Independent open-source builder shipping across **systems compilers**, **offline-first native desktop apps**, **cross-platform networking tools**, and **edge full-stack platforms**.  
 I favor **zero-dependency architectures**, **single-binary delivery**, **deterministic verification**, and **clean module boundaries**.
 
 ---
@@ -29,12 +29,11 @@ I favor **zero-dependency architectures**, **single-binary delivery**, **determi
 | **[ClipboardX](https://github.com/GXSZone/ClipboardX)** | `Rust` · `GPUI` · `SQLCipher` | 100% offline, encrypted cross-platform clipboard manager & account vault — GPU-accelerated floating mini-capsule, smart hover preview, native OCR, and zero telemetry. ([Releases](https://github.com/GXSZone/ClipboardX/releases/latest)) |
 | **[AGY-Proxy](https://github.com/GXSZone/AGY-Proxy)** | `Go` · `CGO_ENABLED=0` · `GPU UI` | Pure Go non-TUN process-scoped proxy gateway, multi-account sandbox isolation, native GPU-rendered desktop UI (D3D11 / Metal / OpenGL), and non-destructive localization tool for Antigravity. |
 
-#### Edge Full-Stack & AI Systems
+#### Edge Full-Stack Systems
 
 | Project | Stack | Architecture & Highlights |
 | :--- | :--- | :--- |
 | **[AcctHub](https://github.com/GXSZone/AcctHub)** | `TypeScript` · `Workers` · `D1` · `Hono` · `React` | Edge-native multi-tier digital commerce & automated fulfillment platform on Cloudflare Workers + D1 — financial-grade ledger reconciliation, white-label distribution, and payment aggregation. ([Live Demo](https://accthub-demo.gxszone.workers.dev)) |
-| **[amz-ad-pilot](https://github.com/GXSZone/amz-ad-pilot)** | `Go` · `Vue 3` · `MySQL` · `Redis` · `LLM` | Self-hosted AI-powered Amazon Sponsored Products operating platform combining campaign automation, deep analytics, and an LLM-driven optimization autopilot agent. |
 
 ---
 
@@ -58,15 +57,15 @@ I favor **zero-dependency architectures**, **single-binary delivery**, **determi
       <img src="https://img.shields.io/badge/Cloudflare_Workers-161B22?style=flat-square&logo=cloudflareworkers&logoColor=F97316" alt="Cloudflare Workers" />
       <img src="https://img.shields.io/badge/Hono-161B22?style=flat-square&logo=hono&logoColor=FB923C" alt="Hono" />
       <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
-      <img src="https://img.shields.io/badge/Vue_3-161B22?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue 3" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
     </td>
   </tr>
   <tr>
-    <td><strong>Data &amp; Automation</strong></td>
+    <td><strong>Data &amp; Tooling</strong></td>
     <td>
       <img src="https://img.shields.io/badge/D1_%2F_SQLite-161B22?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="D1 / SQLite" />
-      <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=60A5FA" alt="MySQL" />
-      <img src="https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=F87171" alt="Redis" />
+      <img src="https://img.shields.io/badge/Drizzle_ORM-161B22?style=flat-square&logo=drizzle&logoColor=C5F74F" alt="Drizzle ORM" />
+      <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=A78BFA" alt="Vite" />
       <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=FACC15" alt="Python" />
       <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=60A5FA" alt="GitHub Actions" />
     </td>

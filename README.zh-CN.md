@@ -14,7 +14,7 @@
 
 <br />
 
-独立开源开发者，长期深耕**系统编译器**、**离线优先原生桌面客户端**、**边缘全栈平台**与 **AI Agent 工程化落地**。  
+独立开源开发者，长期深耕**系统编译器**、**离线优先原生桌面客户端**、**跨平台网络代理工具**与**边缘全栈平台**。  
 偏好**零依赖架构**、**单二进制交付**、**确定性验证门禁**与**清晰的模块边界**。
 
 ---
@@ -29,12 +29,11 @@
 | **[ClipboardX](https://github.com/GXSZone/ClipboardX)** | `Rust` · `GPUI` · `SQLCipher` | 100% 离线、本地加密的跨平台剪贴板管理器与凭据库——GPUI GPU 加速悬浮胶囊、智能悬停预览、原生离线 OCR 与零遥测。([下载版本](https://github.com/GXSZone/ClipboardX/releases/latest)) |
 | **[AGY-Proxy](https://github.com/GXSZone/AGY-Proxy)** | `Go` · `CGO_ENABLED=0` · `GPU UI` | 纯 Go 零 CGO 免 TUN 进程级定向代理网关、一实例一账号沙盒多开、原生 GPU 自绘桌面界面（D3D11 / Metal / OpenGL）与免改盘三端汉化工具。 |
 
-#### 边缘全栈与 AI 系统
+#### 边缘全栈系统
 
 | 项目 | 技术栈 | 核心架构与工程亮点 |
 | :--- | :--- | :--- |
 | **[AcctHub](https://github.com/GXSZone/AcctHub)** | `TypeScript` · `Workers` · `D1` · `Hono` · `React` | 运行在 Cloudflare Workers + D1 边缘计算栈上的全栈多级代理自动发卡与数字商品交易系统——覆盖金融级资金账本对账、白牌分站分发与多渠道支付聚合。([在线演示](https://accthub-demo.gxszone.workers.dev)) |
-| **[amz-ad-pilot](https://github.com/GXSZone/amz-ad-pilot)** | `Go` · `Vue 3` · `MySQL` · `Redis` · `LLM` | 自托管 AI 驱动亚马逊 SP 广告运营平台，集广告活动自动化、深度数据分析与 LLM 自动驾驶优化代理于一体。 |
 
 ---
 
@@ -58,15 +57,15 @@
       <img src="https://img.shields.io/badge/Cloudflare_Workers-161B22?style=flat-square&logo=cloudflareworkers&logoColor=F97316" alt="Cloudflare Workers" />
       <img src="https://img.shields.io/badge/Hono-161B22?style=flat-square&logo=hono&logoColor=FB923C" alt="Hono" />
       <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
-      <img src="https://img.shields.io/badge/Vue_3-161B22?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue 3" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
     </td>
   </tr>
   <tr>
-    <td><strong>数据与自动化</strong></td>
+    <td><strong>数据与工具链</strong></td>
     <td>
       <img src="https://img.shields.io/badge/D1_%2F_SQLite-161B22?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="D1 / SQLite" />
-      <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=60A5FA" alt="MySQL" />
-      <img src="https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=F87171" alt="Redis" />
+      <img src="https://img.shields.io/badge/Drizzle_ORM-161B22?style=flat-square&logo=drizzle&logoColor=C5F74F" alt="Drizzle ORM" />
+      <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=A78BFA" alt="Vite" />
       <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=FACC15" alt="Python" />
       <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=60A5FA" alt="GitHub Actions" />
     </td>

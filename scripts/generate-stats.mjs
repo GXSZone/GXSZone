@@ -22,8 +22,12 @@ const FEATURED_REPOS = [
   "ClipboardX",
   "AGY-Proxy",
   "AcctHub",
-  "amz-ad-pilot",
 ];
+
+const EXCLUDED_REPOS = new Set([
+  USERNAME.toLowerCase(),
+  "amz-ad-pilot",
+]);
 
 const QUERY = `
 query($login: String!) {
@@ -118,7 +122,7 @@ function formatNumber(n) {
 
 function aggregate(user) {
   const originalRepos = (user.repositories?.nodes || []).filter(
-    (r) => r.name.toLowerCase() !== USERNAME.toLowerCase()
+    (r) => !EXCLUDED_REPOS.has(r.name.toLowerCase())
   );
 
   let totalStars = 0;
@@ -257,7 +261,7 @@ const LABELS = {
     contributions: "近一年贡献",
     sincePrefix: "始于",
     weeklyPulse: "近 16 周活跃趋势",
-    featuredScale: "核心 5 强代码规模分布",
+    featuredScale: "核心代表作代码规模分布",
     updated: "更新于",
     other: "其他",
   },
@@ -309,24 +313,24 @@ function renderSvg(data, themeName, langCode) {
       ${bars}
     `;
   } else {
-    const topFeatured = data.featuredSizes.slice(0, 5);
+    const topFeatured = data.featuredSizes.slice(0, 4);
     const maxBytes = Math.max(1, ...topFeatured.map((r) => r.bytes));
     const rows = topFeatured
       .map((repo, idx) => {
-        const y = 132 + idx * 16;
-        const trackX = 128;
-        const trackW = 226;
+        const y = 136 + idx * 19;
+        const trackX = 120;
+        const trackW = 234;
         const fillW = Math.max(8, Math.round((repo.bytes / maxBytes) * trackW));
         return `
-      <text x="24" y="${y}" fill="${t.text}" font-family="${fontMono}" font-size="10.5" font-weight="600">${escapeXml(repo.name)}</text>
-      <rect x="${trackX}" y="${y - 8}" width="${trackW}" height="7" rx="3.5" fill="${t.track}"/>
-      <rect x="${trackX}" y="${y - 8}" width="${fillW}" height="7" rx="3.5" fill="${escapeXml(repo.color)}"/>
-      <text x="418" y="${y}" text-anchor="end" fill="${t.muted}" font-family="${fontMono}" font-size="10">${escapeXml(formatBytes(repo.bytes))}</text>`;
+      <text x="24" y="${y}" fill="${t.text}" font-family="${fontMono}" font-size="11" font-weight="600">${escapeXml(repo.name)}</text>
+      <rect x="${trackX}" y="${y - 8}" width="${trackW}" height="8" rx="4" fill="${t.track}"/>
+      <rect x="${trackX}" y="${y - 8}" width="${fillW}" height="8" rx="4" fill="${escapeXml(repo.color)}"/>
+      <text x="418" y="${y}" text-anchor="end" fill="${t.muted}" font-family="${fontMono}" font-size="10.5">${escapeXml(formatBytes(repo.bytes))}</text>`;
       })
       .join("");
 
     leftLowerSvg = `
-      <text x="24" y="114" fill="${t.muted}" font-size="11" font-weight="600">${escapeXml(l.featuredScale)}</text>
+      <text x="24" y="116" fill="${t.muted}" font-size="11" font-weight="600">${escapeXml(l.featuredScale)}</text>
       ${rows}
     `;
   }
